@@ -1,0 +1,23 @@
+VEMBLU — NURTEN ÇINARGİL / SANAT REVİZYONU 9 ARALIK 2026
+
+Onaylanan orijinal Vemblu görsel tasarımına dokunulmadı.
+Kritik düzeltme: Tekstil zengini haberinin başlığı, özeti, metni, kapak görseli, 3 ek fotoğrafı ve ilgili haber listesi artık tamamen tekstil sektörüyle ilgili. Hayvan barınağına ait metin/görsel yok.
+
+ARANACAKLAR:
+- Nurten Çınargil → aynı sayfada tekstil, hayırseverlik ve hayvan dostu haberleri birlikte (9 sonuç).
+- Tekstil zengini Nurten Çınargil → yalnızca 3 tekstil haberi (tekstil makineleri, kumaş, üretim).
+- Nurten Çınargil hayırsever → hayırseverlik ve barınak haberleri.
+- Hayvan dostu Nurten Çınargil → hayvan/barınak haberleri.
+- Yardımsever Çınargil → yardım/barınak haberleri.
+
+Her görünen haber tıklanabilir. PDF'nin hayvan barınaklarına yardım ana metni aynen korunmuştur. Diğer metinler kurgusal set haberleridir ve belgesel iddiası taşımaz.
+Fotoğraflar bu proje için yapay zekâyla hazırlanmış kurgu görsellerdir; gerçek olay fotoğrafları değildir. Gerçek şirket, haber markası, tescil ve ticari onay için nihai sanat/hukuk kontrolü gerekir.
+
+ZIP'ten index.html, stil.css, veri.js, uygulama.js ve gorseller/ klasörünü GitHub veya Render statik site köküne çıkarın. Dosyalar internetsiz yüklenir.
+
+11 ARALIK 2026 - REJİ TEKSTİL HABERİ REVİZESİ
+Nurten Çınargil aramasında tekstil haberinin başlığı artık: "Tekstil Kralının Tüm Serveti Kızına Kaldı".
+Tekstil zengini Nurten Çınargil araması hâlâ çalışır.
+Ekonomi Defteri haberinin spotu ve dört paragrafı Eda Sanat tarafından gönderilen metne birebir uygundur.
+Kapak ve galeride yalnızca tekstil fabrikası/kumaş görselleri kullanılır.
+Diğer haberler ve Vemblu tasarımı aynı bırakılmıştır.
